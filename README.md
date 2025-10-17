@@ -13,8 +13,7 @@ the report card generated is in folder
 GOOGLE DRIVE LINK: https://drive.google.com/drive/folders/1qnbHhlPpz9mnUkHzSJ-H1lbZGNIkCvrJ?usp=sharing
 
 This is the minor revisions in my paper 
-![IMG_20251017_224015](https://github.com/user-attachments/assets/6b1e9274-5abf-4f06-ac14-9a0a28e5f3cb)
-![IMG_20251017_224023](https://github.com/user-attachments/assets/d8a683c5-3bc9-4396-a4d0-5c866d0d6651)
+![IMG_20251017_224015](https://github.com/user-attachments/assets/6b1e9274-5abf-4f06-ac14-9a0a28e5f3cb)![IMG_20251017_224023](https://github.com/user-attachments/assets/d8a683c5-3bc9-4396-a4d0-5c866d0d6651)
 I have change my database name into sitdownsignin and my system name into Sit Down & Sign In to be formal and
 all the naming conventions in my system as you can see in my attach google link drive all the revisions is followed.
 
